@@ -1,4 +1,4 @@
-# LearnHive Report Agent
+# DataScribe Agent
 
 An AI agent that turns raw business data into a written report automatically.
 
